@@ -1,0 +1,210 @@
+.rs-results {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.rs-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+}
+
+/* ---- shared card surface (matches the rest of the app) ---- */
+.rs-card,
+.rs-errors-card,
+.rs-state-card,
+.rs-error-card {
+  background: var(--surface-card);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-card);
+}
+
+/* ---- candidate card ---- */
+.rs-card {
+  padding: 28px 30px 30px;
+}
+
+.rs-name {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-strong);
+  margin-bottom: 18px;
+}
+
+.rs-fields {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.rs-field {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.rs-label {
+  flex: 0 0 64px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.rs-value {
+  margin: 0;
+  font-size: 15px;
+  color: var(--text-body);
+  word-break: break-word;
+}
+
+/* ---- confidence (small, muted) ---- */
+.rs-confidence {
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-soft);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+}
+
+.rs-confidence-item {
+  font-size: 13px;
+  color: var(--text-faint);
+}
+
+/* ---- provenance (collapsible) ---- */
+.rs-provenance {
+  margin-top: 16px;
+}
+
+.rs-provenance-summary {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-violet-strong);
+  cursor: pointer;
+}
+
+.rs-provenance-list {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.rs-provenance-row {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.rs-provenance-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.rs-provenance-detail {
+  font-size: 13px;
+  color: var(--text-faint);
+}
+
+.rs-empty {
+  color: var(--text-muted);
+  font-size: 15px;
+}
+
+/* ---- errors card ---- */
+.rs-errors-card {
+  padding: 24px 28px 26px;
+  border-color: #f3d6dc;
+  background: #fdf4f6;
+}
+
+.rs-errors-heading {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--no);
+  margin-bottom: 14px;
+}
+
+.rs-errors-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.rs-errors-item {
+  font-size: 14px;
+  color: var(--text-body);
+}
+
+/* ---- loading state ---- */
+.rs-state-card {
+  padding: 44px 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.rs-spinner {
+  width: 26px;
+  height: 26px;
+  color: var(--color-indigo);
+  animation: rs-spin 0.9s linear infinite;
+}
+
+.rs-state-text {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-strong);
+}
+
+@keyframes rs-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ---- error state card ---- */
+.rs-error-card {
+  padding: 28px 30px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border-color: #f3d6dc;
+  background: #fdf4f6;
+}
+
+.rs-error-icon {
+  width: 22px;
+  height: 22px;
+  color: var(--no);
+  flex: 0 0 auto;
+}
+
+.rs-error-text {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--no);
+}
+
+@media (max-width: 860px) {
+  .rs-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rs-spinner {
+    animation: none;
+  }
+}

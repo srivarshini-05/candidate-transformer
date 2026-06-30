@@ -1,0 +1,158 @@
+.pl-card {
+  background: var(--surface-card);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-card);
+  padding: 40px 36px 44px;
+}
+
+.pl-header {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.pl-heading {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-strong);
+  letter-spacing: -0.01em;
+}
+
+.pl-subheading {
+  margin-top: 8px;
+  font-size: 16px;
+  color: var(--text-muted);
+}
+
+.pl-track {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 10px 2px;
+}
+
+.pl-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  width: 112px;
+}
+
+.pl-tile {
+  width: 78px;
+  height: 78px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pl-icon {
+  width: 28px;
+  height: 28px;
+}
+
+.pl-step-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-strong);
+  text-align: center;
+  line-height: 1.3;
+}
+
+.pl-arrow {
+  width: 18px;
+  height: 18px;
+  color: #c2c7da;
+  flex: 0 0 auto;
+  margin-top: 30px;
+}
+
+/* Tile tints — background + matching icon color */
+.pl-tint-blue {
+  background: var(--tile-blue-bg);
+}
+.pl-tint-blue .pl-icon {
+  color: var(--tile-blue-fg);
+}
+
+.pl-tint-slate {
+  background: var(--tile-slate-bg);
+}
+.pl-tint-slate .pl-icon {
+  color: var(--tile-slate-fg);
+}
+
+.pl-tint-violet {
+  background: var(--tile-violet-bg);
+}
+.pl-tint-violet .pl-icon {
+  color: var(--tile-violet-fg);
+}
+
+.pl-tint-rose {
+  background: var(--tile-rose-bg);
+}
+.pl-tint-rose .pl-icon {
+  color: var(--tile-rose-fg);
+}
+
+.pl-tint-teal {
+  background: var(--tile-teal-bg);
+}
+.pl-tint-teal .pl-icon {
+  color: var(--tile-teal-fg);
+}
+
+.pl-tint-green {
+  background: var(--tile-green-bg);
+}
+.pl-tint-green .pl-icon {
+  color: var(--tile-green-fg);
+}
+
+.pl-tint-amber {
+  background: var(--tile-amber-bg);
+}
+.pl-tint-amber .pl-icon {
+  color: var(--tile-amber-fg);
+}
+
+@media (max-width: 1080px) {
+  .pl-card {
+    padding: 36px 22px 40px;
+  }
+  .pl-step {
+    width: 96px;
+  }
+  .pl-tile {
+    width: 70px;
+    height: 70px;
+  }
+  .pl-step-label {
+    font-size: 13px;
+  }
+  .pl-arrow {
+    margin-top: 26px;
+  }
+}
+
+@media (max-width: 760px) {
+  .pl-step {
+    width: 100px;
+  }
+}
+
+@media (max-width: 640px) {
+  .pl-card {
+    padding: 28px 18px 32px;
+  }
+  .pl-arrow {
+    display: none;
+  }
+  .pl-track {
+    gap: 22px 18px;
+  }
+}

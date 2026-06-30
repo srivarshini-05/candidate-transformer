@@ -1,0 +1,112 @@
+/* ============================================================
+   Design tokens — derived from the Figma (indigo/violet on a
+   soft lavender canvas, rounded cards, subtle shadows).
+   ============================================================ */
+:root {
+  /* Brand / accent */
+  --color-indigo: #4f46e5;
+  --color-indigo-strong: #4338ca;
+  --color-violet: #7c3aed;
+  --color-violet-strong: #6d28d9;
+  --color-blue: #2563eb;
+
+  /* Title gradient stops */
+  --gradient-title: linear-gradient(95deg, #4f46e5 0%, #7c3aed 55%, #6d28d9 100%);
+  --gradient-cta: linear-gradient(90deg, #93a4f7 0%, #c4a3f0 100%);
+  --gradient-cta-active: linear-gradient(90deg, #4f46e5 0%, #7c3aed 100%);
+
+  /* Surfaces */
+  --bg-page: #eef0fb;
+  --bg-page-2: #f3f1fc;
+  --surface-card: #ffffff;
+  --surface-inset: #faf9ff;
+  --surface-summary: #f6f4fe;
+
+  /* Text */
+  --text-strong: #0f1222;
+  --text-body: #3b3f4a;
+  --text-muted: #6b7280;
+  --text-faint: #9aa0ac;
+
+  /* Lines / borders */
+  --border-soft: #e6e8f2;
+  --border-dashed: #d7dae8;
+
+  /* Pipeline tile tints */
+  --tile-blue-bg: #eef4ff;
+  --tile-blue-fg: #3b82f6;
+  --tile-slate-bg: #eef1f6;
+  --tile-slate-fg: #64748b;
+  --tile-violet-bg: #f3eeff;
+  --tile-violet-fg: #7c3aed;
+  --tile-rose-bg: #faf0f6;
+  --tile-rose-fg: #b06aa0;
+  --tile-teal-bg: #e8faf3;
+  --tile-teal-fg: #14b88a;
+  --tile-green-bg: #eafaf0;
+  --tile-green-fg: #22b85a;
+  --tile-amber-bg: #fff4e3;
+  --tile-amber-fg: #ea7a17;
+
+  /* Feedback */
+  --ok: #1faa6a;
+  --no: #e0556b;
+
+  /* Shadows */
+  --shadow-card: 0 12px 40px -18px rgba(40, 41, 97, 0.28);
+  --shadow-soft: 0 6px 22px -14px rgba(40, 41, 97, 0.22);
+  --shadow-cta: 0 14px 30px -12px rgba(124, 58, 237, 0.45);
+
+  /* Radii */
+  --radius-xl: 28px;
+  --radius-lg: 22px;
+  --radius-md: 16px;
+  --radius-sm: 12px;
+  --radius-pill: 999px;
+
+  /* Layout */
+  --max-width: 1240px;
+  --gap-section: 28px;
+
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica,
+    Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--text-body);
+  background:
+    radial-gradient(1200px 600px at 50% -200px, var(--bg-page-2), transparent),
+    var(--bg-page);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
